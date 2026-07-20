@@ -2,7 +2,7 @@
     "name": "Contact Intervention",
     "version":  "1.0",
     "author":   "Jamila EL ABBASI",
-    "category": "Jamila ELABBASI",
+    "category": "Jamila EL ABBASI",
 
     "depends":  [
         "contacts",
